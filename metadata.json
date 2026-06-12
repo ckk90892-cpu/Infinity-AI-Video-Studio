@@ -1,0 +1,6 @@
+{
+  "name": "Infinity AI Video Studio",
+  "description": "Premium multi-model AI video generation studio supporting custom styles, advanced camera controls, voiceover, and video project history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
